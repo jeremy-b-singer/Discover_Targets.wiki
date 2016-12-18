@@ -17,7 +17,7 @@ git clone -b edits https://github.com/jeremy-b-singer/Discover_Targets.git
 
 Most likely place for conflicts is in binary word documents, as they are all or nothing - no nice merging.
 
-Jeremy will merge frequently.  If you lost something in the document, there is a good chance you can get it from the version that is in the main branch, or from some committed version. Hopefully, we will not have to much trouble with this.
+Jeremy will merge frequently.  If you lost something in the document, there is a good chance you can get it from the version that is in the main branch, or from some committed version. Hopefully, we will not have too much trouble with this.
 
 Reminder of syntax, from git/bash:
 
